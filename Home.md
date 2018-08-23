@@ -43,7 +43,7 @@ Apiserver is a prerequisite for running Service-Fabrik-Broker. It can be deploye
 ```shell
 bosh –e bosh -d apiserver deploy --vars-store=templates/vars-store.yml templates/apiserver.yml
 ```
-
+Useful prerequisites: When working with apiserver kubectl comes in handy. To configure kubectl locally, please follow steps mentioned in this [doc](https://github.com/cloudfoundry-incubator/service-fabrik-boshrelease/wiki/Configuring-kubectl-for-local-development)
 ### Deploying Service-Fabrik
 
 #### Creating and uploading release:
